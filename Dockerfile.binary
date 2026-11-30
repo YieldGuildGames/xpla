@@ -1,6 +1,6 @@
 FROM alpine:3.24.1 AS downloader
 
-ARG XPLA_VERSION=v1.15.0-rc1
+ARG XPLA_VERSION=v1.16.0-rc0
 
 # Temporary Delight Labs release: HTTPS download without archive checksum verification.
 # Restore this GitHub block when the public release is available, checking its filename.
